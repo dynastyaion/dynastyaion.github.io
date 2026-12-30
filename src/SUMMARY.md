@@ -18,3 +18,4 @@
   - [Sorcerer](classes/sorcerer.md)
   - [Templar](classes/templar.md)
   - [Ranger](classes/ranger.md)
+- [Daevanion Boards](daevanion-boards.md)
