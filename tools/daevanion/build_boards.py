@@ -100,7 +100,7 @@ TEXT = {
             ["Then the passives", "Dominance → Rampage Boost → Impact Hit → Massive Rage → Shatter Frontline → "
              "Lightweight → Mental Conversion → Revitalization Contract → Hold the Line → Impact Blow; done at 387."],
             ["Stats last", "Attack, Critical Hit, Max HP, Defense, Critical Hit Resist and Max MP fill the rest, "
-             "to 415 of 416 points."],
+             "to all 416 points."],
         ],
         "marchutan": [
             ["Weapon Damage Boost first", "All four orange Weapon Damage Boost corners, one at a time; done at 71 "
@@ -114,8 +114,9 @@ TEXT = {
     "newClassSummaries": {
         "brawler": "This route follows <a href=\"https://questlog.gg/aion-2/en/character-builder/"
                    "NemesisOfTheThunderousMoonlight?build-id=118261\" target=\"_blank\" rel=\"noopener\">a "
-                   "questlog.gg Brawler build</a> (415 points). Typhoon Flurry (+1) and Defiance (+2) are partial; "
-                   "the minor passives come in where the build includes them.",
+                   "questlog.gg Brawler build</a> (415 points), plus one Critical Hit node on Zikel (row 4, "
+                   "column 7) for the last point. Typhoon Flurry (+1) and Defiance (+2) are partial; the minor "
+                   "passives come in where the build includes them.",
     },
 }
 
