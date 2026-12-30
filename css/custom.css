@@ -172,3 +172,24 @@
 .nowrap {
   white-space: nowrap;
 }
+
+/* Daevanion board planner page (src/daevanion-boards.md, src/tools/daevanion-boards.html) */
+.content main:has(.planner-frame) {
+  max-width: min(1400px, 100%);
+}
+.planner-frame {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 200px);
+  min-height: 560px;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+  background: #080e18;
+}
+.planner-open {
+  margin: 0.5em 0 0.75em;
+}
+/* the wide planner would sit under mdBook's side prev/next arrows */
+.page-wrapper:has(.planner-frame) .nav-wide-wrapper {
+  display: none;
+}

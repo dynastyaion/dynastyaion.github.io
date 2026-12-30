@@ -1,0 +1,3060 @@
+{
+ "nodeList": [
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910013,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910012,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910015,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910014,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910009,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910008,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910011,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910010,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910005,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910004,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910007,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910006,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910001,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910003,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910002,
+   "open": 0,
+   "row": 1,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910029,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910028,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910031,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910030,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910025,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910024,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910027,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910026,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910021,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910020,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910023,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910022,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910017,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910016,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910019,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910018,
+   "open": 0,
+   "row": 2,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910045,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910044,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910047,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910046,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Shatter Frontline +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Shatter Frontline",
+   "nodeId": 910041,
+   "open": 0,
+   "row": 3,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910040,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Cooldown Reduction +1.5%"
+    }
+   ],
+   "grade": "Unique",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+   "name": "Cooldown Reduction",
+   "nodeId": 910043,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910042,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Hold the Line +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Hold the Line",
+   "nodeId": 910037,
+   "open": 0,
+   "row": 3,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910036,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Exploding Fist +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Exploding Fist",
+   "nodeId": 910039,
+   "open": 0,
+   "row": 3,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910038,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Combat Speed +1.5%"
+    }
+   ],
+   "grade": "Unique",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+   "name": "Combat Speed",
+   "nodeId": 910033,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910032,
+   "open": 0,
+   "row": 3,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910035,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910034,
+   "open": 0,
+   "row": 3,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910061,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910060,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Mental Conversion +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Mental Conversion",
+   "nodeId": 910063,
+   "open": 0,
+   "row": 5,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910062,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910057,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910056,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910059,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910058,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910053,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910052,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910055,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910054,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910049,
+   "open": 0,
+   "row": 4,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910048,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910051,
+   "open": 0,
+   "row": 4,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Chain Fist +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Chain Fist",
+   "nodeId": 910050,
+   "open": 0,
+   "row": 4,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910077,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910076,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910079,
+   "open": 0,
+   "row": 6,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910078,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Dominance +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Dominance",
+   "nodeId": 910073,
+   "open": 0,
+   "row": 5,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910072,
+   "open": 0,
+   "row": 5,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910075,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910074,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910069,
+   "open": 0,
+   "row": 5,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Rampage +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Rampage",
+   "nodeId": 910068,
+   "open": 0,
+   "row": 5,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Ground Smash +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Ground Smash",
+   "nodeId": 910071,
+   "open": 0,
+   "row": 5,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910070,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910065,
+   "open": 0,
+   "row": 5,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910064,
+   "open": 0,
+   "row": 5,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910067,
+   "open": 0,
+   "row": 5,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910066,
+   "open": 0,
+   "row": 5,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910093,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910092,
+   "open": 0,
+   "row": 7,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Roundhouse +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Roundhouse",
+   "nodeId": 910095,
+   "open": 0,
+   "row": 7,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910094,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910089,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910088,
+   "open": 0,
+   "row": 6,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910091,
+   "open": 0,
+   "row": 7,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910090,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910085,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910084,
+   "open": 0,
+   "row": 6,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910087,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910086,
+   "open": 0,
+   "row": 6,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910081,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910080,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910083,
+   "open": 0,
+   "row": 6,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910082,
+   "open": 0,
+   "row": 6,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910109,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Defiance +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Defiance",
+   "nodeId": 910108,
+   "open": 0,
+   "row": 8,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910111,
+   "open": 0,
+   "row": 8,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910110,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910105,
+   "open": 0,
+   "row": 7,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910104,
+   "open": 0,
+   "row": 7,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910107,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910106,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910101,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [
+    {
+     "desc": "Rampage Boost +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Rampage Boost",
+   "nodeId": 910100,
+   "open": 0,
+   "row": 7,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910103,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910102,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910097,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910096,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910099,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910098,
+   "open": 0,
+   "row": 7,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910125,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910124,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910127,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [
+    {
+     "desc": "Dominance +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Dominance",
+   "nodeId": 910126,
+   "open": 0,
+   "row": 9,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910121,
+   "open": 0,
+   "row": 9,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910120,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910123,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910122,
+   "open": 0,
+   "row": 9,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910117,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910116,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910119,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Typhoon Flurry +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Typhoon Flurry",
+   "nodeId": 910118,
+   "open": 0,
+   "row": 8,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": ""
+    }
+   ],
+   "grade": "None",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Start_Sprite.png",
+   "name": "Nezekan - Start",
+   "nodeId": 910113,
+   "open": 0,
+   "row": 8,
+   "type": "Start"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910112,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910115,
+   "open": 0,
+   "row": 8,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910114,
+   "open": 0,
+   "row": 8,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910141,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910140,
+   "open": 0,
+   "row": 10,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910143,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910142,
+   "open": 0,
+   "row": 10,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910137,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910136,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910139,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910138,
+   "open": 0,
+   "row": 10,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910133,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910132,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910135,
+   "open": 0,
+   "row": 9,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910134,
+   "open": 0,
+   "row": 9,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910129,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910128,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Flurry +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Flurry",
+   "nodeId": 910131,
+   "open": 0,
+   "row": 9,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910130,
+   "open": 0,
+   "row": 9,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910157,
+   "open": 0,
+   "row": 11,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910156,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910159,
+   "open": 0,
+   "row": 11,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Whirlwind +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Whirlwind",
+   "nodeId": 910158,
+   "open": 0,
+   "row": 11,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Rampage Boost +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Rampage Boost",
+   "nodeId": 910153,
+   "open": 0,
+   "row": 11,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910152,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Shoulder Tackle +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Shoulder Tackle",
+   "nodeId": 910155,
+   "open": 0,
+   "row": 11,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910154,
+   "open": 0,
+   "row": 11,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910149,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910148,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910151,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910150,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910145,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910144,
+   "open": 0,
+   "row": 10,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910147,
+   "open": 0,
+   "row": 10,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910146,
+   "open": 0,
+   "row": 10,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910173,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910172,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910175,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910174,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910169,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "HP +100"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max HP",
+   "nodeId": 910168,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910171,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910170,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910165,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910164,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910167,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910166,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "MP +50"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Max MP",
+   "nodeId": 910161,
+   "open": 0,
+   "row": 11,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910160,
+   "open": 0,
+   "row": 11,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Hold the Line +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Hold the Line",
+   "nodeId": 910163,
+   "open": 0,
+   "row": 11,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "Attack Bonus +3"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Attack",
+   "nodeId": 910162,
+   "open": 0,
+   "row": 11,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [
+    {
+     "desc": "Mental Conversion +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Mental Conversion",
+   "nodeId": 910189,
+   "open": 0,
+   "row": 13,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910188,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Critical Hit +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit",
+   "nodeId": 910191,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910190,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [
+    {
+     "desc": "Shatter Frontline +1"
+    }
+   ],
+   "grade": "Rare",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+   "name": "Skill Level Up - Shatter Frontline",
+   "nodeId": 910185,
+   "open": 0,
+   "row": 13,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910184,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [
+    {
+     "desc": "Ascending Blow +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Ascending Blow",
+   "nodeId": 910187,
+   "open": 0,
+   "row": 13,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910186,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910181,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910180,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [
+    {
+     "desc": "Cooldown Reduction +1.5%"
+    }
+   ],
+   "grade": "Unique",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+   "name": "Cooldown Reduction",
+   "nodeId": 910183,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910182,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910177,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [
+    {
+     "desc": "Sweeping Kick +1"
+    }
+   ],
+   "grade": "Legend",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+   "name": "Skill Level Up - Sweeping Kick",
+   "nodeId": 910176,
+   "open": 0,
+   "row": 12,
+   "type": "SkillLevel"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910179,
+   "open": 0,
+   "row": 12,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Critical Hit Resist +5"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Critical Hit Resist",
+   "nodeId": 910178,
+   "open": 0,
+   "row": 12,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910205,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910204,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910207,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910206,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910201,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910200,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910203,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910202,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910197,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910196,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910199,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910198,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [
+    {
+     "desc": "Combat Speed +1.5%"
+    }
+   ],
+   "grade": "Unique",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+   "name": "Combat Speed",
+   "nodeId": 910193,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [
+    {
+     "desc": "Defense Bonus +30"
+    }
+   ],
+   "grade": "Common",
+   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+   "name": "Defense",
+   "nodeId": 910192,
+   "open": 0,
+   "row": 13,
+   "type": "Stat"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910195,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910194,
+   "open": 0,
+   "row": 13,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 11,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910221,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 10,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910220,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910223,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 12,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910222,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 7,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910217,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 6,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910216,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 9,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910219,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 8,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910218,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 3,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910213,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 2,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910212,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 5,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910215,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 4,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910214,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910209,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 13,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910208,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 1,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910211,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910210,
+   "open": 0,
+   "row": 14,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 15,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910225,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  },
+  {
+   "boardId": 91,
+   "col": 14,
+   "effectList": [],
+   "grade": "None",
+   "icon": "",
+   "name": "",
+   "nodeId": 910224,
+   "open": 0,
+   "row": 15,
+   "type": "None"
+  }
+ ]
+}

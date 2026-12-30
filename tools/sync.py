@@ -4,8 +4,8 @@
 Reads the doc's tab list from its public page, downloads each tab as a .docx
 export, and rewrites every page, SUMMARY.md, and src/images/. Those are all
 generated: edit the Google Doc, or the rules/config in this file, never the
-Markdown directly. Other files in src/ (app icons, manifest.webmanifest) are
-hand-maintained and left alone.
+Markdown directly. Other files in src/ (app icons, manifest.webmanifest, the
+EXTRA_PAGES below and src/tools/) are hand-maintained and left alone.
 
 Usage:
     python3 tools/sync.py              # fetch the doc and regenerate src/
@@ -72,6 +72,12 @@ TABS = [
     Tab("Sorcerer", "classes/sorcerer.md", "Sorcerer", 1),
     Tab("Templar", "classes/templar.md", "Templar", 1),
     Tab("Ranger", "classes/ranger.md", "Ranger", 1),
+]
+
+# Pages that aren't in the Google Doc. They're maintained by hand in src/, the
+# sync leaves them alone, and they're listed in the sidebar after the doc's tabs.
+EXTRA_PAGES = [
+    ("daevanion-boards.md", "Daevanion Boards"),  # board planner (src/tools/daevanion-boards.html)
 ]
 
 # Tabs whose bullet lists render as task-list checkboxes (the .docx export
@@ -794,6 +800,8 @@ def summary():
     for t in TABS:
         if t.depth is not None:
             lines.append("  " * t.depth + f"- [{t.title}]({t.path})")
+    for path, title in EXTRA_PAGES:
+        lines.append(f"- [{title}]({path})")
     return "\n".join(lines) + "\n"
 
 
@@ -820,7 +828,7 @@ def main():
     for dirpath, _, files in os.walk(SRC):
         for fn in files:
             rel = os.path.relpath(os.path.join(dirpath, fn), SRC)
-            keep = rel in pages if fn.endswith(".md") else rel in run.written if rel.startswith("images/") else True
+            keep = (rel in pages or rel in dict(EXTRA_PAGES)) if fn.endswith(".md") else rel in run.written if rel.startswith("images/") else True
             if not keep:
                 os.remove(os.path.join(dirpath, fn))
                 print(f"removed {rel}", file=sys.stderr)
